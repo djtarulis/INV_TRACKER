@@ -1,0 +1,24 @@
+# Claude Code
+.claude/
+
+# Build output
+build/
+dist/
+
+# PyInstaller spec file
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db

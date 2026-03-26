@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python inventory_tracker.py)",
+      "Bash(py --version)",
+      "Bash(where py:*)",
+      "Bash(where python3:*)",
+      "Bash(py inventory_tracker.py)",
+      "Bash(py -m pip show pyinstaller)",
+      "Bash(py:*)"
+    ]
+  }
+}
